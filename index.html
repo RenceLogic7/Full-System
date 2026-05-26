@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Algebra Interactive Tutor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#007BFF">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <h1>Algebra Interactive Tutor</h1>
+    <p>Full System</p>
+  </header>
+
+  <div class="controls">
+
+    <select id="mode">
+      <option value="mcq">Student – MCQ</option>
+      <option value="typed">Student – Step Input</option>
+      <option value="teacher">Teacher Mode</option>
+      <option value="dashboard">Dashboard</option>
+    </select>
+
+    <select id="topic">
+      <option value="indices">Indices</option>
+      <option value="indicial">Indicial Equations</option>
+      <option value="logarithm">Logarithms</option>
+      <option value="logeq">Logarithmic Equations</option>
+      <option value="standard">Standard Form</option>
+      <option value="sigfig">Significant Figures</option>
+      <option value="dp">Decimal Places</option>
+    </select>
+
+    <select id="difficulty">
+      <option value="simple">Simple</option>
+      <option value="medium" selected>Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+
+    <button id="generateBtn">Generate Question</button>
+
+  </div>
+
+  <div class="manual-input">
+    <input type="text" id="expressionInput" placeholder="Enter expression">
+    <button id="goBtn">Go</button>
+  </div>
+
+  <div id="question"></div>
+
+  <div class="answer-input">
+    <input type="text" id="answerInput" placeholder="Input answer">
+    <button id="checkAnswerBtn">Check</button>
+  </div>
+
+  <div class="solution-btn">
+    <button id="solutionBtn">Show Full Solution</button>
+  </div>
+
+  <div id="interaction"></div>
+  <div id="feedback"></div>
+  <div id="steps"></div>
+
+  <footer>Developed by Adeoye Adewusi  ||  adeoyeadewusi2020@gmail.com</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+ 

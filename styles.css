@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #FAF1EA;
+}
+
+/* =====================
+   CONTAINER
+===================== */
+.container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 10px;
+  background: #FFF8E7;
+  padding: 16px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* =====================
+   HEADER
+===================== */
+header {
+  text-align: center;
+  background: #020617;
+  color: white;
+  padding: 1rem;
+  border-radius: 10px;
+  font-size: 1.2rem;
+}
+
+/* =====================
+   CONTROLS GRID
+   (MOBILE FIRST = 1 column)
+===================== */
+.controls {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+/* =====================
+   FLEX GROUPS
+===================== */
+.manual-input,
+.answer-input,
+.solution-btn {
+  display: flex;
+  flex-direction: column; /* stack on mobile */
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* =====================
+   INPUTS & BUTTONS
+===================== */
+select, input, button {
+  width: 100%;
+  height: 48px;
+  padding: 8px 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+}
+
+input {
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #122D2F;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #1E4B4E;
+}
+
+/* =====================
+   QUESTION & STEPS
+===================== */
+#question {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin: 20px 0;
+  text-align: center;
+}
+
+#steps {
+  background: #f4f6fa;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.math {
+  background: white;
+  padding: 8px;
+  border-left: 4px solid #007BFF;
+  margin: 8px 0;
+  font-size: 0.95rem;
+}
+
+/* =====================
+   FEEDBACK
+===================== */
+.good { color: green; }
+.bad { color: red; }
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9rem;
+  background: #020617;
+  color: #94a3b8;
+}
+
+/* =====================
+   TABLET (>= 600px)
+===================== */
+@media (min-width: 600px) {
+  .controls {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .manual-input,
+  .answer-input,
+  .solution-btn {
+    flex-direction: row; /* side-by-side */
+  }
+}
+
+/* =====================
+   DESKTOP (>= 900px)
+===================== */
+@media (min-width: 900px) {
+  .controls {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Prevent ANY horizontal overflow */
+body {
+  overflow-x: hidden;
+}
+
+/* Ensure all elements stay within screen */
+* {
+  max-width: 100%;
+}
+
+/* Make dynamic content safe */
+.step-box {
+  margin: 10px;
+  overflow-wrap: break-word;
+}
